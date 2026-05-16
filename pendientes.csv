@@ -1,0 +1,5 @@
+﻿id;descripcion;tipo;fecha_creacion;estado;fecha_modificacion;fecha_vencimiento
+1;Avanzar cursos en AWS Skill Builder;rimac;2026-05-16 12:33:42;pendiente;2026-05-16 12:35:20;
+2;Avanzar cursos en GCP Skill Boost;rimac;2026-05-16 12:34:18;pendiente;2026-05-16 12:35:30;
+3;Certificación Nivel Fundacional en OCI;rimac;2026-05-16 12:36:07;pendiente;2026-05-16 12:36:07;
+4;Ir a Chosica (Ver terreno y tomar fotos);personal;2026-05-16 12:37:23;pendiente;2026-05-16 12:37:23;2026-06-30
